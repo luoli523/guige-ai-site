@@ -1,5 +1,5 @@
 baseURL = 'https://guige.ai/guige-ai-site/'
-languageCode = 'zh-CN'
+locale = 'zh-CN'
 defaultContentLanguage = 'zh-cn'
 title = '鬼哥的 AI 行业动态'
 enableRobotsTXT = true
